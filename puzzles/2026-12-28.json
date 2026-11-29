@@ -1,0 +1,343 @@
+{
+  "date": "2026-12-28",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "R",
+      "A",
+      "I",
+      "L"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "V",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "V",
+      "",
+      "N"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "Y",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "N"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "F",
+      "U",
+      "G"
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "N",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "R",
+      "A",
+      "I",
+      "L"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "V",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "V",
+      "",
+      "N"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "Y",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "N"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "F",
+      "U",
+      "G"
+    ]
+  ],
+  "bonusSquares": {
+    "5,0": "triple-word",
+    "6,2": "double-word",
+    "3,0": "flat-bonus",
+    "0,1": "double-letter",
+    "3,2": "triple-letter"
+  },
+  "flatBonusValues": {
+    "3,0": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "LINING",
+      "row": 1,
+      "col": 6,
+      "direction": "vertical"
+    },
+    {
+      "word": "RAIL",
+      "row": 1,
+      "col": 3,
+      "direction": "horizontal"
+    },
+    {
+      "word": "FUG",
+      "row": 6,
+      "col": 4,
+      "direction": "horizontal"
+    },
+    {
+      "word": "NAVVY",
+      "row": 0,
+      "col": 4,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "A",
+    "W",
+    "E",
+    "E",
+    "X",
+    "G"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "W",
+        "A",
+        "X",
+        "E",
+        "N",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "R",
+        "A",
+        "I",
+        "L"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "V",
+        "",
+        "I"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "V",
+        "",
+        "N"
+      ],
+      [
+        "",
+        "",
+        "G",
+        "E",
+        "Y",
+        "",
+        "I"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "N"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "F",
+        "U",
+        "G"
+      ]
+    ],
+    "newKeys": [
+      "0,0",
+      "0,1",
+      "0,2",
+      "0,3",
+      "4,2",
+      "4,3"
+    ],
+    "score": 75,
+    "completionBonus": 50,
+    "words": [
+      "WAXEN",
+      "GEY",
+      "ER"
+    ],
+    "scoringWords": [
+      {
+        "word": "WAXEN",
+        "row": 0,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 16
+      },
+      {
+        "word": "GEY",
+        "row": 4,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 7
+      },
+      {
+        "word": "ER",
+        "row": 0,
+        "col": 3,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "WAXEN",
+        "row": 0,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 18,
+        "usedTiles": 4,
+        "newKeys": [
+          "0,0",
+          "0,1",
+          "0,2",
+          "0,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "WAXEN",
+            "row": 0,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 16
+          },
+          {
+            "word": "ER",
+            "row": 0,
+            "col": 3,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "GEY",
+        "row": 4,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 7,
+        "usedTiles": 2,
+        "newKeys": [
+          "4,2",
+          "4,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "GEY",
+            "row": 4,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 7
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 428
+  }
+}
