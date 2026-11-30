@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-29",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "C",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "G",
+      "E",
+      "L",
+      "D",
+      "",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "M",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "P",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "V",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Y",
+      "O",
+      "M",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "C",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "G",
+      "E",
+      "L",
+      "D",
+      "",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "M",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "P",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "V",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Y",
+      "O",
+      "M",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "1,6": "triple-word",
+    "4,5": "double-word",
+    "6,4": "flat-bonus",
+    "6,6": "double-letter"
+  },
+  "flatBonusValues": {
+    "6,4": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "GROOVY",
+      "row": 1,
+      "col": 0,
+      "direction": "vertical"
+    },
+    {
+      "word": "GELD",
+      "row": 1,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "YOM",
+      "row": 6,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "CLOMP",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "O",
+    "G",
+    "E",
+    "W",
+    "T",
+    "I"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "C",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "G",
+        "E",
+        "L",
+        "D",
+        "",
+        "",
+        ""
+      ],
+      [
+        "R",
+        "",
+        "O",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "O",
+        "",
+        "M",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "O",
+        "",
+        "P",
+        "E",
+        "W",
+        "I",
+        "T"
+      ],
+      [
+        "V",
+        "",
+        "",
+        "",
+        "O",
+        "",
+        ""
+      ],
+      [
+        "Y",
+        "O",
+        "M",
+        "",
+        "G",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "4,3",
+      "4,4",
+      "4,5",
+      "4,6",
+      "5,4",
+      "6,4"
+    ],
+    "score": 80,
+    "completionBonus": 50,
+    "words": [
+      "PEWIT",
+      "WOG"
+    ],
+    "scoringWords": [
+      {
+        "word": "PEWIT",
+        "row": 4,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 20
+      },
+      {
+        "word": "WOG",
+        "row": 4,
+        "col": 4,
+        "direction": "vertical",
+        "score": 10
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "PEWIT",
+        "row": 4,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 20,
+        "usedTiles": 4,
+        "newKeys": [
+          "4,3",
+          "4,4",
+          "4,5",
+          "4,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "PEWIT",
+            "row": 4,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 20
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "WOG",
+        "row": 4,
+        "col": 4,
+        "direction": "vertical",
+        "score": 10,
+        "usedTiles": 2,
+        "newKeys": [
+          "5,4",
+          "6,4"
+        ],
+        "scoringWords": [
+          {
+            "word": "WOG",
+            "row": 4,
+            "col": 4,
+            "direction": "vertical",
+            "score": 10
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 683
+  }
+}
