@@ -1,0 +1,372 @@
+{
+  "date": "2026-12-30",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "S",
+      "",
+      "",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "T",
+      "R",
+      "I",
+      "C",
+      "K"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "E"
+    ],
+    [
+      "",
+      "D",
+      "U",
+      "N",
+      "G",
+      "E",
+      "D"
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "S",
+      "",
+      "",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "T",
+      "R",
+      "I",
+      "C",
+      "K"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "E"
+    ],
+    [
+      "",
+      "D",
+      "U",
+      "N",
+      "G",
+      "E",
+      "D"
+    ]
+  ],
+  "bonusSquares": {
+    "0,3": "double-word",
+    "2,0": "flat-bonus",
+    "4,0": "double-letter",
+    "0,5": "triple-letter",
+    "0,1": "double-letter",
+    "2,4": "triple-letter"
+  },
+  "flatBonusValues": {
+    "2,0": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "DUNGED",
+      "row": 6,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "PIKED",
+      "row": 2,
+      "col": 6,
+      "direction": "vertical"
+    },
+    {
+      "word": "TRICK",
+      "row": 4,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "SOT",
+      "row": 2,
+      "col": 2,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "E",
+    "A",
+    "L",
+    "N",
+    "U",
+    "D"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "L",
+        "A",
+        "S",
+        "E",
+        "D",
+        "",
+        "P"
+      ],
+      [
+        "",
+        "N",
+        "O",
+        "",
+        "U",
+        "",
+        "I"
+      ],
+      [
+        "",
+        "",
+        "T",
+        "R",
+        "I",
+        "C",
+        "K"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "E"
+      ],
+      [
+        "",
+        "D",
+        "U",
+        "N",
+        "G",
+        "E",
+        "D"
+      ]
+    ],
+    "newKeys": [
+      "2,0",
+      "2,1",
+      "2,3",
+      "2,4",
+      "3,4",
+      "3,1"
+    ],
+    "score": 74,
+    "completionBonus": 50,
+    "words": [
+      "LASED",
+      "NO",
+      "AN",
+      "DUI"
+    ],
+    "scoringWords": [
+      {
+        "word": "LASED",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 12
+      },
+      {
+        "word": "NO",
+        "row": 3,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "AN",
+        "row": 2,
+        "col": 1,
+        "direction": "vertical",
+        "score": 2
+      },
+      {
+        "word": "DUI",
+        "row": 2,
+        "col": 4,
+        "direction": "vertical",
+        "score": 8
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "LASED",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 12,
+        "usedTiles": 4,
+        "newKeys": [
+          "2,0",
+          "2,1",
+          "2,3",
+          "2,4"
+        ],
+        "scoringWords": [
+          {
+            "word": "LASED",
+            "row": 2,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 12
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "DUI",
+        "row": 2,
+        "col": 4,
+        "direction": "vertical",
+        "score": 8,
+        "usedTiles": 1,
+        "newKeys": [
+          "3,4"
+        ],
+        "scoringWords": [
+          {
+            "word": "DUI",
+            "row": 2,
+            "col": 4,
+            "direction": "vertical",
+            "score": 8
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "AN",
+        "row": 2,
+        "col": 1,
+        "direction": "vertical",
+        "score": 4,
+        "usedTiles": 1,
+        "newKeys": [
+          "3,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "NO",
+            "row": 3,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "AN",
+            "row": 2,
+            "col": 1,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1416
+  }
+}
