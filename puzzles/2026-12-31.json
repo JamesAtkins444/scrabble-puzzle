@@ -1,0 +1,328 @@
+{
+  "date": "2026-12-31",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "H"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "O"
+    ],
+    [
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "A",
+      "R",
+      "E",
+      "A",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "G",
+      "E",
+      "N",
+      "T",
+      "R",
+      "Y"
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "H"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "O"
+    ],
+    [
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "A",
+      "R",
+      "E",
+      "A",
+      "",
+      "P"
+    ],
+    [
+      "",
+      "G",
+      "E",
+      "N",
+      "T",
+      "R",
+      "Y"
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,6": "double-word",
+    "0,3": "flat-bonus",
+    "1,0": "double-letter",
+    "6,0": "triple-letter",
+    "6,4": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,3": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "GENTRY",
+      "row": 4,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "PREEN",
+      "row": 2,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "AREA",
+      "row": 3,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "HOPPY",
+      "row": 0,
+      "col": 6,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "A",
+    "A",
+    "E",
+    "M",
+    "H",
+    "T"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "H"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "O"
+      ],
+      [
+        "",
+        "",
+        "P",
+        "",
+        "",
+        "",
+        "P"
+      ],
+      [
+        "",
+        "A",
+        "R",
+        "E",
+        "A",
+        "",
+        "P"
+      ],
+      [
+        "A",
+        "G",
+        "E",
+        "N",
+        "T",
+        "R",
+        "Y"
+      ],
+      [
+        "",
+        "",
+        "E",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "A",
+        "N",
+        "T",
+        "H",
+        "E",
+        "M"
+      ]
+    ],
+    "newKeys": [
+      "6,1",
+      "6,3",
+      "6,4",
+      "6,5",
+      "6,6",
+      "4,0"
+    ],
+    "score": 91,
+    "completionBonus": 50,
+    "words": [
+      "AGENTRY",
+      "ANTHEM"
+    ],
+    "scoringWords": [
+      {
+        "word": "AGENTRY",
+        "row": 4,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 11
+      },
+      {
+        "word": "ANTHEM",
+        "row": 6,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 30
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "ANTHEM",
+        "row": 6,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 30,
+        "usedTiles": 5,
+        "newKeys": [
+          "6,1",
+          "6,3",
+          "6,4",
+          "6,5",
+          "6,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "ANTHEM",
+            "row": 6,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 30
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "AGENTRY",
+        "row": 4,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 11,
+        "usedTiles": 1,
+        "newKeys": [
+          "4,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "AGENTRY",
+            "row": 4,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 11
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1259
+  }
+}
