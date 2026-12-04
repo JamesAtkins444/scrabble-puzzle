@@ -1,0 +1,385 @@
+{
+  "date": "2027-01-01",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "L",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "N",
+      "O",
+      "R",
+      "T",
+      "H"
+    ],
+    [
+      "",
+      "",
+      "",
+      "D",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "G",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "E",
+      "R",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "L",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "N",
+      "O",
+      "R",
+      "T",
+      "H"
+    ],
+    [
+      "",
+      "",
+      "",
+      "D",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "G",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "E",
+      "R",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "1,0": "double-word",
+    "0,6": "flat-bonus",
+    "3,0": "triple-letter",
+    "5,0": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,6": 4
+  },
+  "puzzleWords": [
+    {
+      "word": "LODGED",
+      "row": 1,
+      "col": 3,
+      "direction": "vertical"
+    },
+    {
+      "word": "CERED",
+      "row": 5,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "NORTH",
+      "row": 2,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "DORE",
+      "row": 0,
+      "col": 4,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "I",
+    "E",
+    "L",
+    "N",
+    "A",
+    "D"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "D",
+        "",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "",
+        "L",
+        "O",
+        "",
+        "A"
+      ],
+      [
+        "",
+        "",
+        "N",
+        "O",
+        "R",
+        "T",
+        "H"
+      ],
+      [
+        "",
+        "",
+        "",
+        "D",
+        "E",
+        "I",
+        "L"
+      ],
+      [
+        "",
+        "",
+        "",
+        "G",
+        "",
+        "N",
+        ""
+      ],
+      [
+        "",
+        "",
+        "C",
+        "E",
+        "R",
+        "E",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "",
+        "D",
+        "E",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "0,6",
+      "1,6",
+      "3,6",
+      "3,5",
+      "4,5",
+      "6,4"
+    ],
+    "score": 76,
+    "completionBonus": 50,
+    "words": [
+      "DEIL",
+      "DE",
+      "RE",
+      "TINE",
+      "DAHL"
+    ],
+    "scoringWords": [
+      {
+        "word": "DEIL",
+        "row": 3,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "DE",
+        "row": 6,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "RE",
+        "row": 5,
+        "col": 4,
+        "direction": "vertical",
+        "score": 2
+      },
+      {
+        "word": "TINE",
+        "row": 2,
+        "col": 5,
+        "direction": "vertical",
+        "score": 4
+      },
+      {
+        "word": "DAHL",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 12
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "DAHL",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 12,
+        "usedTiles": 3,
+        "newKeys": [
+          "0,6",
+          "1,6",
+          "3,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "DAHL",
+            "row": 0,
+            "col": 6,
+            "direction": "vertical",
+            "score": 12
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "TINE",
+        "row": 2,
+        "col": 5,
+        "direction": "vertical",
+        "score": 9,
+        "usedTiles": 2,
+        "newKeys": [
+          "3,5",
+          "4,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "DEIL",
+            "row": 3,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "TINE",
+            "row": 2,
+            "col": 5,
+            "direction": "vertical",
+            "score": 4
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "DE",
+        "row": 6,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 5,
+        "usedTiles": 1,
+        "newKeys": [
+          "6,4"
+        ],
+        "scoringWords": [
+          {
+            "word": "DE",
+            "row": 6,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "RE",
+            "row": 5,
+            "col": 4,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1439
+  }
+}

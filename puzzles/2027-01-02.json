@@ -1,0 +1,343 @@
+{
+  "date": "2027-01-02",
+  "boardSize": 7,
+  "board": [
+    [
+      "E",
+      "X",
+      "E",
+      "Q",
+      "U",
+      "Y",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "",
+      "",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "P",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "E",
+      "B",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "E",
+      "X",
+      "E",
+      "Q",
+      "U",
+      "Y",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "",
+      "",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "P",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "E",
+      "B",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,6": "triple-word",
+    "4,6": "double-word",
+    "5,4": "flat-bonus",
+    "6,2": "triple-letter",
+    "5,0": "double-letter"
+  },
+  "flatBonusValues": {
+    "5,4": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "EXEQUY",
+      "row": 0,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "EMEER",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "DEBT",
+      "row": 3,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "YEP",
+      "row": 0,
+      "col": 5,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "I",
+    "N",
+    "H",
+    "E",
+    "U",
+    "D"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "E",
+        "X",
+        "E",
+        "Q",
+        "U",
+        "Y",
+        ""
+      ],
+      [
+        "",
+        "",
+        "M",
+        "",
+        "",
+        "E",
+        ""
+      ],
+      [
+        "",
+        "",
+        "E",
+        "",
+        "",
+        "P",
+        "I"
+      ],
+      [
+        "",
+        "D",
+        "E",
+        "B",
+        "T",
+        "",
+        "N"
+      ],
+      [
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "U"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "H",
+        "E"
+      ]
+    ],
+    "newKeys": [
+      "2,6",
+      "3,6",
+      "4,6",
+      "5,6",
+      "6,6",
+      "6,5"
+    ],
+    "score": 105,
+    "completionBonus": 50,
+    "words": [
+      "PI",
+      "HE",
+      "INDUE"
+    ],
+    "scoringWords": [
+      {
+        "word": "PI",
+        "row": 2,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "HE",
+        "row": 6,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 15
+      },
+      {
+        "word": "INDUE",
+        "row": 2,
+        "col": 6,
+        "direction": "vertical",
+        "score": 36
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "INDUE",
+        "row": 2,
+        "col": 6,
+        "direction": "vertical",
+        "score": 40,
+        "usedTiles": 5,
+        "newKeys": [
+          "2,6",
+          "3,6",
+          "4,6",
+          "5,6",
+          "6,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "PI",
+            "row": 2,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "INDUE",
+            "row": 2,
+            "col": 6,
+            "direction": "vertical",
+            "score": 36
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "HE",
+        "row": 6,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 15,
+        "usedTiles": 1,
+        "newKeys": [
+          "6,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "HE",
+            "row": 6,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 15
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 875
+  }
+}
