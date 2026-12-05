@@ -1,0 +1,372 @@
+{
+  "date": "2027-01-03",
+  "boardSize": 7,
+  "board": [
+    [
+      "B",
+      "U",
+      "R",
+      "B",
+      "L",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "A",
+      "",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "",
+      "G",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "J",
+      "O",
+      "E",
+      "",
+      "N",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "B",
+      "U",
+      "R",
+      "B",
+      "L",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "A",
+      "",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "",
+      "G",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "J",
+      "O",
+      "E",
+      "",
+      "N",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "4,6": "double-word",
+    "2,6": "flat-bonus",
+    "6,1": "triple-letter",
+    "6,4": "double-letter",
+    "6,6": "double-letter",
+    "2,0": "triple-letter"
+  },
+  "flatBonusValues": {
+    "2,6": 4
+  },
+  "puzzleWords": [
+    {
+      "word": "BURBLE",
+      "row": 0,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "LOGAN",
+      "row": 0,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "RAMEE",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "JOE",
+      "row": 4,
+      "col": 0,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "A",
+    "Y",
+    "E",
+    "G",
+    "E",
+    "P"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "B",
+        "U",
+        "R",
+        "B",
+        "L",
+        "E",
+        ""
+      ],
+      [
+        "E",
+        "",
+        "A",
+        "",
+        "O",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "M",
+        "",
+        "G",
+        "",
+        ""
+      ],
+      [
+        "",
+        "P",
+        "E",
+        "",
+        "A",
+        "",
+        ""
+      ],
+      [
+        "J",
+        "O",
+        "E",
+        "",
+        "N",
+        "",
+        ""
+      ],
+      [
+        "",
+        "G",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "A",
+        "Y",
+        "E",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "3,1",
+      "5,1",
+      "6,1",
+      "6,0",
+      "6,2",
+      "1,0"
+    ],
+    "score": 90,
+    "completionBonus": 50,
+    "words": [
+      "PE",
+      "AYE",
+      "BE",
+      "POGY"
+    ],
+    "scoringWords": [
+      {
+        "word": "PE",
+        "row": 3,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "AYE",
+        "row": 6,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 14
+      },
+      {
+        "word": "BE",
+        "row": 0,
+        "col": 0,
+        "direction": "vertical",
+        "score": 4
+      },
+      {
+        "word": "POGY",
+        "row": 3,
+        "col": 1,
+        "direction": "vertical",
+        "score": 18
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "POGY",
+        "row": 3,
+        "col": 1,
+        "direction": "vertical",
+        "score": 22,
+        "usedTiles": 3,
+        "newKeys": [
+          "3,1",
+          "5,1",
+          "6,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "PE",
+            "row": 3,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "POGY",
+            "row": 3,
+            "col": 1,
+            "direction": "vertical",
+            "score": 18
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "AYE",
+        "row": 6,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 14,
+        "usedTiles": 2,
+        "newKeys": [
+          "6,0",
+          "6,2"
+        ],
+        "scoringWords": [
+          {
+            "word": "AYE",
+            "row": 6,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 14
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "BE",
+        "row": 0,
+        "col": 0,
+        "direction": "vertical",
+        "score": 4,
+        "usedTiles": 1,
+        "newKeys": [
+          "1,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "BE",
+            "row": 0,
+            "col": 0,
+            "direction": "vertical",
+            "score": 4
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 844
+  }
+}
