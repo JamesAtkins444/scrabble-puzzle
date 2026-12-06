@@ -1,0 +1,370 @@
+{
+  "date": "2027-01-04",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "G",
+      ""
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "U",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "F",
+      "R",
+      "O",
+      "W",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "K",
+      "U",
+      "D",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "G",
+      ""
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "U",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "F",
+      "R",
+      "O",
+      "W",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "N",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "K",
+      "U",
+      "D",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,6": "double-word",
+    "1,0": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "1,0": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "TURNUP",
+      "row": 1,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "FROWN",
+      "row": 3,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "KUDO",
+      "row": 5,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "GRUNT",
+      "row": 0,
+      "col": 5,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "L",
+    "E",
+    "O",
+    "A",
+    "N",
+    "F"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "G",
+        ""
+      ],
+      [
+        "",
+        "",
+        "T",
+        "",
+        "",
+        "R",
+        ""
+      ],
+      [
+        "F",
+        "O",
+        "U",
+        "",
+        "",
+        "U",
+        ""
+      ],
+      [
+        "",
+        "F",
+        "R",
+        "O",
+        "W",
+        "N",
+        ""
+      ],
+      [
+        "",
+        "",
+        "N",
+        "",
+        "",
+        "T",
+        ""
+      ],
+      [
+        "",
+        "K",
+        "U",
+        "D",
+        "O",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "P",
+        "E",
+        "N",
+        "A",
+        "L"
+      ]
+    ],
+    "newKeys": [
+      "6,3",
+      "6,4",
+      "6,5",
+      "6,6",
+      "2,0",
+      "2,1"
+    ],
+    "score": 80,
+    "completionBonus": 50,
+    "words": [
+      "FOU",
+      "PENAL",
+      "OF",
+      "DE",
+      "ON"
+    ],
+    "scoringWords": [
+      {
+        "word": "FOU",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 6
+      },
+      {
+        "word": "PENAL",
+        "row": 6,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 14
+      },
+      {
+        "word": "OF",
+        "row": 2,
+        "col": 1,
+        "direction": "vertical",
+        "score": 5
+      },
+      {
+        "word": "DE",
+        "row": 5,
+        "col": 3,
+        "direction": "vertical",
+        "score": 3
+      },
+      {
+        "word": "ON",
+        "row": 5,
+        "col": 4,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "PENAL",
+        "row": 6,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 19,
+        "usedTiles": 4,
+        "newKeys": [
+          "6,3",
+          "6,4",
+          "6,5",
+          "6,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "PENAL",
+            "row": 6,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 14
+          },
+          {
+            "word": "DE",
+            "row": 5,
+            "col": 3,
+            "direction": "vertical",
+            "score": 3
+          },
+          {
+            "word": "ON",
+            "row": 5,
+            "col": 4,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "FOU",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 11,
+        "usedTiles": 2,
+        "newKeys": [
+          "2,0",
+          "2,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "FOU",
+            "row": 2,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 6
+          },
+          {
+            "word": "OF",
+            "row": 2,
+            "col": 1,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1314
+  }
+}
