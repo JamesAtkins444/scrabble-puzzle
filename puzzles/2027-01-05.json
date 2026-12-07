@@ -1,0 +1,344 @@
+{
+  "date": "2027-01-05",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "F",
+      "I",
+      "T"
+    ],
+    [
+      "W",
+      "",
+      "",
+      "",
+      "U",
+      "",
+      ""
+    ],
+    [
+      "A",
+      "",
+      "",
+      "",
+      "Z",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "U",
+      "S",
+      "S",
+      "E",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "F",
+      "I",
+      "T"
+    ],
+    [
+      "W",
+      "",
+      "",
+      "",
+      "U",
+      "",
+      ""
+    ],
+    [
+      "A",
+      "",
+      "",
+      "",
+      "Z",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "U",
+      "S",
+      "S",
+      "E",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "2,2": "double-word",
+    "0,0": "flat-bonus",
+    "6,6": "double-letter",
+    "6,2": "double-letter",
+    "6,0": "triple-letter",
+    "0,2": "triple-letter"
+  },
+  "flatBonusValues": {
+    "0,0": 4
+  },
+  "puzzleWords": [
+    {
+      "word": "RUSSET",
+      "row": 4,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "FUZEE",
+      "row": 1,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "WAR",
+      "row": 2,
+      "col": 0,
+      "direction": "vertical"
+    },
+    {
+      "word": "FIT",
+      "row": 1,
+      "col": 4,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "V",
+    "T",
+    "O",
+    "E",
+    "L",
+    "I"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "V",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "I",
+        "",
+        "F",
+        "I",
+        "T"
+      ],
+      [
+        "W",
+        "",
+        "L",
+        "",
+        "U",
+        "",
+        ""
+      ],
+      [
+        "A",
+        "",
+        "E",
+        "",
+        "Z",
+        "",
+        ""
+      ],
+      [
+        "R",
+        "U",
+        "S",
+        "S",
+        "E",
+        "T",
+        ""
+      ],
+      [
+        "",
+        "",
+        "T",
+        "O",
+        "E",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "0,2",
+      "1,2",
+      "2,2",
+      "3,2",
+      "5,2",
+      "5,3"
+    ],
+    "score": 89,
+    "completionBonus": 50,
+    "words": [
+      "TOE",
+      "VILEST",
+      "SO"
+    ],
+    "scoringWords": [
+      {
+        "word": "TOE",
+        "row": 5,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "VILEST",
+        "row": 0,
+        "col": 2,
+        "direction": "vertical",
+        "score": 34
+      },
+      {
+        "word": "SO",
+        "row": 4,
+        "col": 3,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "VILEST",
+        "row": 0,
+        "col": 2,
+        "direction": "vertical",
+        "score": 34,
+        "usedTiles": 5,
+        "newKeys": [
+          "0,2",
+          "1,2",
+          "2,2",
+          "3,2",
+          "5,2"
+        ],
+        "scoringWords": [
+          {
+            "word": "VILEST",
+            "row": 0,
+            "col": 2,
+            "direction": "vertical",
+            "score": 34
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "TOE",
+        "row": 5,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 5,
+        "usedTiles": 1,
+        "newKeys": [
+          "5,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "TOE",
+            "row": 5,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "SO",
+            "row": 4,
+            "col": 3,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1139
+  }
+}
