@@ -1,0 +1,400 @@
+{
+  "date": "2027-01-06",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "O",
+      "S",
+      "M",
+      "I",
+      "C",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "O",
+      "T",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "O",
+      "I",
+      "D",
+      "I",
+      "U",
+      "M"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "O",
+      "S",
+      "M",
+      "I",
+      "C",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "O",
+      "T",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "E",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "O",
+      "I",
+      "D",
+      "I",
+      "U",
+      "M"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "3,0": "double-word"
+  },
+  "flatBonusValues": {},
+  "puzzleWords": [
+    {
+      "word": "OIDIUM",
+      "row": 5,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "MOOED",
+      "row": 1,
+      "col": 3,
+      "direction": "vertical"
+    },
+    {
+      "word": "COTED",
+      "row": 3,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "OSMIC",
+      "row": 1,
+      "col": 1,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "D",
+    "U",
+    "S",
+    "E",
+    "G",
+    "E"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "G",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "O",
+        "S",
+        "M",
+        "I",
+        "C",
+        ""
+      ],
+      [
+        "D",
+        "E",
+        "",
+        "O",
+        "",
+        "U",
+        ""
+      ],
+      [
+        "E",
+        "S",
+        "C",
+        "O",
+        "T",
+        "E",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "",
+        "E",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "O",
+        "I",
+        "D",
+        "I",
+        "U",
+        "M"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "3,0",
+      "3,1",
+      "2,0",
+      "2,1",
+      "0,1",
+      "2,5"
+    ],
+    "score": 89,
+    "completionBonus": 50,
+    "words": [
+      "DE",
+      "ESCOTED",
+      "DE",
+      "GOES",
+      "CUE"
+    ],
+    "scoringWords": [
+      {
+        "word": "DE",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "ESCOTED",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 20
+      },
+      {
+        "word": "DE",
+        "row": 2,
+        "col": 0,
+        "direction": "vertical",
+        "score": 6
+      },
+      {
+        "word": "GOES",
+        "row": 0,
+        "col": 1,
+        "direction": "vertical",
+        "score": 5
+      },
+      {
+        "word": "CUE",
+        "row": 1,
+        "col": 5,
+        "direction": "vertical",
+        "score": 5
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "ESCOTED",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 20,
+        "usedTiles": 2,
+        "newKeys": [
+          "3,0",
+          "3,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "ESCOTED",
+            "row": 3,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 20
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "DE",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 12,
+        "usedTiles": 2,
+        "newKeys": [
+          "2,0",
+          "2,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "DE",
+            "row": 2,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "DE",
+            "row": 2,
+            "col": 0,
+            "direction": "vertical",
+            "score": 6
+          },
+          {
+            "word": "OES",
+            "row": 1,
+            "col": 1,
+            "direction": "vertical",
+            "score": 3
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "GOES",
+        "row": 0,
+        "col": 1,
+        "direction": "vertical",
+        "score": 5,
+        "usedTiles": 1,
+        "newKeys": [
+          "0,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "GOES",
+            "row": 0,
+            "col": 1,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      },
+      {
+        "turn": 4,
+        "word": "CUE",
+        "row": 1,
+        "col": 5,
+        "direction": "vertical",
+        "score": 5,
+        "usedTiles": 1,
+        "newKeys": [
+          "2,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "CUE",
+            "row": 1,
+            "col": 5,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 957
+  }
+}
