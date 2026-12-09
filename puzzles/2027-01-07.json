@@ -1,0 +1,382 @@
+{
+  "date": "2027-01-07",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "M",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "U",
+      "",
+      "V",
+      "",
+      "K",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "W",
+      "O",
+      "O",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "T",
+      "",
+      "M",
+      "",
+      "O",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "I",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "T",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "M",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "U",
+      "",
+      "V",
+      "",
+      "K",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "W",
+      "O",
+      "O",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "T",
+      "",
+      "M",
+      "",
+      "O",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "I",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "T",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,6": "double-word"
+  },
+  "flatBonusValues": {},
+  "puzzleWords": [
+    {
+      "word": "MUSTEE",
+      "row": 0,
+      "col": 1,
+      "direction": "vertical"
+    },
+    {
+      "word": "SWOON",
+      "row": 2,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "VOMIT",
+      "row": 1,
+      "col": 3,
+      "direction": "vertical"
+    },
+    {
+      "word": "KNOT",
+      "row": 1,
+      "col": 5,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "V",
+    "I",
+    "E",
+    "X",
+    "H",
+    "O"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "O",
+        "M",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "X",
+        "U",
+        "",
+        "V",
+        "",
+        "K",
+        ""
+      ],
+      [
+        "",
+        "S",
+        "W",
+        "O",
+        "O",
+        "N",
+        ""
+      ],
+      [
+        "",
+        "T",
+        "",
+        "M",
+        "",
+        "O",
+        "H"
+      ],
+      [
+        "",
+        "E",
+        "",
+        "I",
+        "",
+        "T",
+        "I"
+      ],
+      [
+        "",
+        "E",
+        "",
+        "T",
+        "",
+        "",
+        "V"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "E"
+      ]
+    ],
+    "newKeys": [
+      "3,6",
+      "4,6",
+      "5,6",
+      "6,6",
+      "0,0",
+      "1,0"
+    ],
+    "score": 99,
+    "completionBonus": 50,
+    "words": [
+      "OM",
+      "XU",
+      "OH",
+      "TI",
+      "OX",
+      "HIVE"
+    ],
+    "scoringWords": [
+      {
+        "word": "OM",
+        "row": 0,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "XU",
+        "row": 1,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 9
+      },
+      {
+        "word": "OH",
+        "row": 3,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "TI",
+        "row": 4,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "OX",
+        "row": 0,
+        "col": 0,
+        "direction": "vertical",
+        "score": 9
+      },
+      {
+        "word": "HIVE",
+        "row": 3,
+        "col": 6,
+        "direction": "vertical",
+        "score": 20
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "HIVE",
+        "row": 3,
+        "col": 6,
+        "direction": "vertical",
+        "score": 27,
+        "usedTiles": 4,
+        "newKeys": [
+          "3,6",
+          "4,6",
+          "5,6",
+          "6,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "OH",
+            "row": 3,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "TI",
+            "row": 4,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "HIVE",
+            "row": 3,
+            "col": 6,
+            "direction": "vertical",
+            "score": 20
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "OX",
+        "row": 0,
+        "col": 0,
+        "direction": "vertical",
+        "score": 22,
+        "usedTiles": 2,
+        "newKeys": [
+          "0,0",
+          "1,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "OM",
+            "row": 0,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "XU",
+            "row": 1,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 9
+          },
+          {
+            "word": "OX",
+            "row": 0,
+            "col": 0,
+            "direction": "vertical",
+            "score": 9
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 630
+  }
+}
