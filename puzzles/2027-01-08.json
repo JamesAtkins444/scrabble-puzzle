@@ -1,0 +1,359 @@
+{
+  "date": "2027-01-08",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "M",
+      "E",
+      "N",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "O"
+    ],
+    [
+      "",
+      "",
+      "B",
+      "R",
+      "U",
+      "I",
+      "N"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "L"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "Y"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "H",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "M",
+      "E",
+      "N",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "O"
+    ],
+    [
+      "",
+      "",
+      "B",
+      "R",
+      "U",
+      "I",
+      "N"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      "L"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "Y"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "H",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,0": "triple-word",
+    "2,0": "double-word",
+    "4,0": "flat-bonus",
+    "6,2": "triple-letter",
+    "6,6": "double-letter",
+    "4,2": "triple-letter"
+  },
+  "flatBonusValues": {
+    "4,0": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "DOURAH",
+      "row": 0,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "BRUIN",
+      "row": 2,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "MEND",
+      "row": 0,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "ONLY",
+      "row": 1,
+      "col": 6,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "U",
+    "P",
+    "E",
+    "G",
+    "D",
+    "E"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "E",
+        "M",
+        "E",
+        "N",
+        "D",
+        "",
+        ""
+      ],
+      [
+        "D",
+        "",
+        "",
+        "",
+        "O",
+        "",
+        "O"
+      ],
+      [
+        "G",
+        "",
+        "B",
+        "R",
+        "U",
+        "I",
+        "N"
+      ],
+      [
+        "E",
+        "",
+        "",
+        "",
+        "R",
+        "",
+        "L"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "A",
+        "",
+        "Y"
+      ],
+      [
+        "",
+        "",
+        "",
+        "U",
+        "H",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "P",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "0,0",
+      "1,0",
+      "2,0",
+      "3,0",
+      "5,3",
+      "6,3"
+    ],
+    "score": 79,
+    "completionBonus": 50,
+    "words": [
+      "EMEND",
+      "UH",
+      "EDGE",
+      "UP"
+    ],
+    "scoringWords": [
+      {
+        "word": "EMEND",
+        "row": 0,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 8
+      },
+      {
+        "word": "UH",
+        "row": 5,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "EDGE",
+        "row": 0,
+        "col": 0,
+        "direction": "vertical",
+        "score": 12
+      },
+      {
+        "word": "UP",
+        "row": 5,
+        "col": 3,
+        "direction": "vertical",
+        "score": 4
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "EDGE",
+        "row": 0,
+        "col": 0,
+        "direction": "vertical",
+        "score": 20,
+        "usedTiles": 4,
+        "newKeys": [
+          "0,0",
+          "1,0",
+          "2,0",
+          "3,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "EMEND",
+            "row": 0,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 8
+          },
+          {
+            "word": "EDGE",
+            "row": 0,
+            "col": 0,
+            "direction": "vertical",
+            "score": 12
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "UP",
+        "row": 5,
+        "col": 3,
+        "direction": "vertical",
+        "score": 9,
+        "usedTiles": 2,
+        "newKeys": [
+          "5,3",
+          "6,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "UH",
+            "row": 5,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "UP",
+            "row": 5,
+            "col": 3,
+            "direction": "vertical",
+            "score": 4
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 549
+  }
+}
