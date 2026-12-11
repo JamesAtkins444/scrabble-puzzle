@@ -1,0 +1,356 @@
+{
+  "date": "2027-01-09",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "A",
+      "S",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "U",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "I",
+      "",
+      ""
+    ],
+    [
+      "D",
+      "H",
+      "U",
+      "R",
+      "N",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "M",
+      "",
+      "",
+      "G",
+      "",
+      ""
+    ],
+    [
+      "",
+      "M",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "A",
+      "S",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "U",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "I",
+      "",
+      ""
+    ],
+    [
+      "D",
+      "H",
+      "U",
+      "R",
+      "N",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "M",
+      "",
+      "",
+      "G",
+      "",
+      ""
+    ],
+    [
+      "",
+      "M",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "2,0": "double-word",
+    "0,0": "flat-bonus",
+    "6,6": "triple-letter"
+  },
+  "flatBonusValues": {
+    "0,0": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "DHURNA",
+      "row": 4,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "SUING",
+      "row": 1,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "CASED",
+      "row": 1,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "HMM",
+      "row": 4,
+      "col": 1,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "A",
+    "A",
+    "P",
+    "T",
+    "O",
+    "P"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "A",
+        "",
+        "C",
+        "A",
+        "S",
+        "E",
+        "D"
+      ],
+      [
+        "P",
+        "",
+        "",
+        "",
+        "U",
+        "",
+        ""
+      ],
+      [
+        "O",
+        "",
+        "",
+        "P",
+        "I",
+        "",
+        ""
+      ],
+      [
+        "D",
+        "H",
+        "U",
+        "R",
+        "N",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "M",
+        "",
+        "A",
+        "G",
+        "",
+        ""
+      ],
+      [
+        "",
+        "M",
+        "",
+        "T",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,0",
+      "2,0",
+      "3,0",
+      "3,3",
+      "5,3",
+      "6,3"
+    ],
+    "score": 77,
+    "completionBonus": 50,
+    "words": [
+      "PI",
+      "AG",
+      "APOD",
+      "PRAT"
+    ],
+    "scoringWords": [
+      {
+        "word": "PI",
+        "row": 3,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "AG",
+        "row": 5,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "APOD",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 14
+      },
+      {
+        "word": "PRAT",
+        "row": 3,
+        "col": 3,
+        "direction": "vertical",
+        "score": 6
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "APOD",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 14,
+        "usedTiles": 3,
+        "newKeys": [
+          "1,0",
+          "2,0",
+          "3,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "APOD",
+            "row": 1,
+            "col": 0,
+            "direction": "vertical",
+            "score": 14
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "PRAT",
+        "row": 3,
+        "col": 3,
+        "direction": "vertical",
+        "score": 13,
+        "usedTiles": 3,
+        "newKeys": [
+          "3,3",
+          "5,3",
+          "6,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "PI",
+            "row": 3,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "AG",
+            "row": 5,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "PRAT",
+            "row": 3,
+            "col": 3,
+            "direction": "vertical",
+            "score": 6
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 849
+  }
+}
