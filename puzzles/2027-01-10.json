@@ -1,0 +1,369 @@
+{
+  "date": "2027-01-10",
+  "boardSize": 7,
+  "board": [
+    [
+      "G",
+      "R",
+      "I",
+      "M",
+      "L",
+      "Y",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "I",
+      "L",
+      "L",
+      "E",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "B",
+      "R",
+      "I",
+      "N",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "G",
+      "R",
+      "I",
+      "M",
+      "L",
+      "Y",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "I",
+      "L",
+      "L",
+      "E",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "B",
+      "R",
+      "I",
+      "N",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,6": "double-word",
+    "6,1": "flat-bonus",
+    "6,3": "triple-letter"
+  },
+  "flatBonusValues": {
+    "6,1": 4
+  },
+  "puzzleWords": [
+    {
+      "word": "GRIMLY",
+      "row": 0,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "ILLER",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "ILLER",
+      "row": 2,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "BRINE",
+      "row": 4,
+      "col": 1,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "N",
+    "O",
+    "K",
+    "E",
+    "E",
+    "G"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "G",
+        "R",
+        "I",
+        "M",
+        "L",
+        "Y",
+        ""
+      ],
+      [
+        "",
+        "",
+        "L",
+        "O",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "I",
+        "L",
+        "L",
+        "E",
+        "R",
+        ""
+      ],
+      [
+        "",
+        "",
+        "E",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "B",
+        "R",
+        "I",
+        "N",
+        "E",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "N",
+        "",
+        "",
+        ""
+      ],
+      [
+        "G",
+        "E",
+        "E",
+        "K",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "5,3",
+      "6,3",
+      "6,0",
+      "6,1",
+      "6,2",
+      "1,3"
+    ],
+    "score": 97,
+    "completionBonus": 50,
+    "words": [
+      "LO",
+      "GEEK",
+      "MOL",
+      "INK"
+    ],
+    "scoringWords": [
+      {
+        "word": "LO",
+        "row": 1,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "GEEK",
+        "row": 6,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 23
+      },
+      {
+        "word": "MOL",
+        "row": 0,
+        "col": 3,
+        "direction": "vertical",
+        "score": 5
+      },
+      {
+        "word": "INK",
+        "row": 4,
+        "col": 3,
+        "direction": "vertical",
+        "score": 17
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "INK",
+        "row": 4,
+        "col": 3,
+        "direction": "vertical",
+        "score": 17,
+        "usedTiles": 2,
+        "newKeys": [
+          "5,3",
+          "6,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "INK",
+            "row": 4,
+            "col": 3,
+            "direction": "vertical",
+            "score": 17
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "GEEK",
+        "row": 6,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 23,
+        "usedTiles": 3,
+        "newKeys": [
+          "6,0",
+          "6,1",
+          "6,2"
+        ],
+        "scoringWords": [
+          {
+            "word": "GEEK",
+            "row": 6,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 23
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "MOL",
+        "row": 0,
+        "col": 3,
+        "direction": "vertical",
+        "score": 7,
+        "usedTiles": 1,
+        "newKeys": [
+          "1,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "LO",
+            "row": 1,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "MOL",
+            "row": 0,
+            "col": 3,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 879
+  }
+}
