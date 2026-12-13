@@ -1,0 +1,370 @@
+{
+  "date": "2027-01-11",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "S",
+      "K",
+      "A",
+      "G",
+      ""
+    ],
+    [
+      "",
+      "",
+      "W",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "P",
+      "O",
+      "R",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "L",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "S",
+      "K",
+      "A",
+      "G",
+      ""
+    ],
+    [
+      "",
+      "",
+      "W",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "",
+      "",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "P",
+      "O",
+      "R",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "L",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "1,0": "double-word",
+    "5,0": "flat-bonus",
+    "6,3": "double-letter",
+    "3,0": "double-letter"
+  },
+  "flatBonusValues": {
+    "5,0": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "GUNNEL",
+      "row": 0,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "SKAG",
+      "row": 0,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "SWEPT",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "PORN",
+      "row": 3,
+      "col": 2,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "O",
+    "R",
+    "B",
+    "R",
+    "E",
+    "E"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "S",
+        "K",
+        "A",
+        "G",
+        ""
+      ],
+      [
+        "B",
+        "O",
+        "W",
+        "",
+        "",
+        "U",
+        ""
+      ],
+      [
+        "E",
+        "R",
+        "E",
+        "",
+        "",
+        "N",
+        ""
+      ],
+      [
+        "E",
+        "",
+        "P",
+        "O",
+        "R",
+        "N",
+        ""
+      ],
+      [
+        "R",
+        "",
+        "T",
+        "",
+        "",
+        "E",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "L",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,0",
+      "1,1",
+      "2,0",
+      "3,0",
+      "4,0",
+      "2,1"
+    ],
+    "score": 85,
+    "completionBonus": 50,
+    "words": [
+      "BOW",
+      "ERE",
+      "BEER",
+      "OR"
+    ],
+    "scoringWords": [
+      {
+        "word": "BOW",
+        "row": 1,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 16
+      },
+      {
+        "word": "ERE",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "BEER",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 14
+      },
+      {
+        "word": "OR",
+        "row": 1,
+        "col": 1,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "BOW",
+        "row": 1,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 16,
+        "usedTiles": 2,
+        "newKeys": [
+          "1,0",
+          "1,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "BOW",
+            "row": 1,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 16
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "BEER",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 14,
+        "usedTiles": 3,
+        "newKeys": [
+          "2,0",
+          "3,0",
+          "4,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "BEER",
+            "row": 1,
+            "col": 0,
+            "direction": "vertical",
+            "score": 14
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "ERE",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 5,
+        "usedTiles": 1,
+        "newKeys": [
+          "2,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "ERE",
+            "row": 2,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "OR",
+            "row": 1,
+            "col": 1,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 786
+  }
+}
