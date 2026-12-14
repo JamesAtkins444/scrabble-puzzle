@@ -1,0 +1,357 @@
+{
+  "date": "2027-01-12",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "F",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "E",
+      "N",
+      "A",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "A",
+      "N",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "T",
+      "O",
+      "G",
+      "U",
+      "E",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "F",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "E",
+      "N",
+      "A",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "U",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "A",
+      "N",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "T",
+      "O",
+      "G",
+      "U",
+      "E",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "4,2": "double-word",
+    "0,2": "flat-bonus",
+    "4,0": "triple-letter",
+    "1,0": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,2": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "FAUNAE",
+      "row": 1,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "ANI",
+      "row": 4,
+      "col": 4,
+      "direction": "horizontal"
+    },
+    {
+      "word": "MENAD",
+      "row": 2,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "TOGUE",
+      "row": 6,
+      "col": 1,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "V",
+    "I",
+    "G",
+    "E",
+    "R",
+    "I"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "V",
+        "I",
+        "E",
+        "R",
+        "",
+        "F",
+        ""
+      ],
+      [
+        "I",
+        "",
+        "M",
+        "E",
+        "N",
+        "A",
+        "D"
+      ],
+      [
+        "G",
+        "",
+        "",
+        "",
+        "",
+        "U",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "A",
+        "N",
+        "I"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "T",
+        "O",
+        "G",
+        "U",
+        "E",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,0",
+      "1,1",
+      "1,2",
+      "1,3",
+      "2,0",
+      "3,0"
+    ],
+    "score": 78,
+    "completionBonus": 50,
+    "words": [
+      "VIER",
+      "VIG",
+      "EM",
+      "RE"
+    ],
+    "scoringWords": [
+      {
+        "word": "VIER",
+        "row": 1,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 11
+      },
+      {
+        "word": "VIG",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 11
+      },
+      {
+        "word": "EM",
+        "row": 1,
+        "col": 2,
+        "direction": "vertical",
+        "score": 4
+      },
+      {
+        "word": "RE",
+        "row": 1,
+        "col": 3,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "VIER",
+        "row": 1,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 17,
+        "usedTiles": 4,
+        "newKeys": [
+          "1,0",
+          "1,1",
+          "1,2",
+          "1,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "VIER",
+            "row": 1,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 11
+          },
+          {
+            "word": "EM",
+            "row": 1,
+            "col": 2,
+            "direction": "vertical",
+            "score": 4
+          },
+          {
+            "word": "RE",
+            "row": 1,
+            "col": 3,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "VIG",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 11,
+        "usedTiles": 2,
+        "newKeys": [
+          "2,0",
+          "3,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "VIG",
+            "row": 1,
+            "col": 0,
+            "direction": "vertical",
+            "score": 11
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 476
+  }
+}
