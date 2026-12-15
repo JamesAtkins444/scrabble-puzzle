@@ -1,0 +1,366 @@
+{
+  "date": "2027-01-13",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "P",
+      "",
+      ""
+    ],
+    [
+      "T",
+      "",
+      "M",
+      "O",
+      "U",
+      "T",
+      "H"
+    ],
+    [
+      "A",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      ""
+    ],
+    [
+      "P",
+      "O",
+      "N",
+      "D",
+      "E",
+      "R",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "P",
+      "",
+      ""
+    ],
+    [
+      "T",
+      "",
+      "M",
+      "O",
+      "U",
+      "T",
+      "H"
+    ],
+    [
+      "A",
+      "",
+      "",
+      "",
+      "L",
+      "",
+      ""
+    ],
+    [
+      "P",
+      "O",
+      "N",
+      "D",
+      "E",
+      "R",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,5": "triple-word",
+    "5,2": "double-word"
+  },
+  "flatBonusValues": {},
+  "puzzleWords": [
+    {
+      "word": "PONDER",
+      "row": 3,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "TAPIR",
+      "row": 1,
+      "col": 0,
+      "direction": "vertical"
+    },
+    {
+      "word": "PULE",
+      "row": 0,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "MOUTH",
+      "row": 1,
+      "col": 2,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "U",
+    "E",
+    "S",
+    "E",
+    "L",
+    "N"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "P",
+        "",
+        ""
+      ],
+      [
+        "T",
+        "",
+        "M",
+        "O",
+        "U",
+        "T",
+        "H"
+      ],
+      [
+        "A",
+        "",
+        "",
+        "",
+        "L",
+        "",
+        "E"
+      ],
+      [
+        "P",
+        "O",
+        "N",
+        "D",
+        "E",
+        "R",
+        "S"
+      ],
+      [
+        "I",
+        "",
+        "",
+        "",
+        "",
+        "U",
+        ""
+      ],
+      [
+        "R",
+        "",
+        "",
+        "",
+        "",
+        "L",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "E",
+        "N"
+      ]
+    ],
+    "newKeys": [
+      "2,6",
+      "3,6",
+      "4,5",
+      "5,5",
+      "6,5",
+      "6,6"
+    ],
+    "score": 84,
+    "completionBonus": 50,
+    "words": [
+      "PONDERS",
+      "EN",
+      "RULE",
+      "HES"
+    ],
+    "scoringWords": [
+      {
+        "word": "PONDERS",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 10
+      },
+      {
+        "word": "EN",
+        "row": 6,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 6
+      },
+      {
+        "word": "RULE",
+        "row": 3,
+        "col": 5,
+        "direction": "vertical",
+        "score": 12
+      },
+      {
+        "word": "HES",
+        "row": 1,
+        "col": 6,
+        "direction": "vertical",
+        "score": 6
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "HES",
+        "row": 1,
+        "col": 6,
+        "direction": "vertical",
+        "score": 16,
+        "usedTiles": 2,
+        "newKeys": [
+          "2,6",
+          "3,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "PONDERS",
+            "row": 3,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 10
+          },
+          {
+            "word": "HES",
+            "row": 1,
+            "col": 6,
+            "direction": "vertical",
+            "score": 6
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "RULE",
+        "row": 3,
+        "col": 5,
+        "direction": "vertical",
+        "score": 12,
+        "usedTiles": 3,
+        "newKeys": [
+          "4,5",
+          "5,5",
+          "6,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "RULE",
+            "row": 3,
+            "col": 5,
+            "direction": "vertical",
+            "score": 12
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "EN",
+        "row": 6,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 6,
+        "usedTiles": 1,
+        "newKeys": [
+          "6,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "EN",
+            "row": 6,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 6
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1006
+  }
+}
