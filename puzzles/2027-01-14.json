@@ -1,0 +1,326 @@
+{
+  "date": "2027-01-14",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "S",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "T",
+      "H",
+      "R",
+      "O",
+      "E"
+    ],
+    [
+      "N",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "K",
+      "U",
+      "E",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "D",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "R",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "S",
+      "",
+      "O",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "T",
+      "H",
+      "R",
+      "O",
+      "E"
+    ],
+    [
+      "N",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "K",
+      "U",
+      "E",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "D",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,5": "triple-word",
+    "0,5": "double-word",
+    "0,0": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "0,0": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "ROTTED",
+      "row": 1,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "THROE",
+      "row": 3,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "KUE",
+      "row": 5,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "SINK",
+      "row": 2,
+      "col": 0,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "E",
+    "Z",
+    "E",
+    "L",
+    "T",
+    "A"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "S",
+        "",
+        "O",
+        "",
+        "",
+        "Z",
+        ""
+      ],
+      [
+        "I",
+        "",
+        "T",
+        "H",
+        "R",
+        "O",
+        "E"
+      ],
+      [
+        "N",
+        "",
+        "T",
+        "",
+        "",
+        "E",
+        ""
+      ],
+      [
+        "K",
+        "U",
+        "E",
+        "",
+        "",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "",
+        "D",
+        "",
+        "L",
+        "E",
+        "T"
+      ]
+    ],
+    "newKeys": [
+      "2,5",
+      "4,5",
+      "5,5",
+      "6,5",
+      "6,4",
+      "6,6"
+    ],
+    "score": 101,
+    "completionBonus": 50,
+    "words": [
+      "LET",
+      "ZOEAE"
+    ],
+    "scoringWords": [
+      {
+        "word": "LET",
+        "row": 6,
+        "col": 4,
+        "direction": "horizontal",
+        "score": 9
+      },
+      {
+        "word": "ZOEAE",
+        "row": 2,
+        "col": 5,
+        "direction": "vertical",
+        "score": 42
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "ZOEAE",
+        "row": 2,
+        "col": 5,
+        "direction": "vertical",
+        "score": 42,
+        "usedTiles": 4,
+        "newKeys": [
+          "2,5",
+          "4,5",
+          "5,5",
+          "6,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "ZOEAE",
+            "row": 2,
+            "col": 5,
+            "direction": "vertical",
+            "score": 42
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "LET",
+        "row": 6,
+        "col": 4,
+        "direction": "horizontal",
+        "score": 9,
+        "usedTiles": 2,
+        "newKeys": [
+          "6,4",
+          "6,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "LET",
+            "row": 6,
+            "col": 4,
+            "direction": "horizontal",
+            "score": 9
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 928
+  }
+}
