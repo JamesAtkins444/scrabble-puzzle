@@ -1,0 +1,369 @@
+{
+  "date": "2027-01-15",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "T",
+      "O",
+      "N",
+      "Y"
+    ],
+    [
+      "",
+      "A",
+      "",
+      "",
+      "B",
+      "",
+      ""
+    ],
+    [
+      "C",
+      "A",
+      "S",
+      "H",
+      "E",
+      "W",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "R",
+      "",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "T",
+      "O",
+      "N",
+      "Y"
+    ],
+    [
+      "",
+      "A",
+      "",
+      "",
+      "B",
+      "",
+      ""
+    ],
+    [
+      "C",
+      "A",
+      "S",
+      "H",
+      "E",
+      "W",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "0,1": "triple-word",
+    "0,5": "double-word",
+    "0,3": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "0,3": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "CASHEW",
+      "row": 5,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "ROBE",
+      "row": 2,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "HAAR",
+      "row": 3,
+      "col": 1,
+      "direction": "vertical"
+    },
+    {
+      "word": "TONY",
+      "row": 3,
+      "col": 3,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "U",
+    "P",
+    "T",
+    "P",
+    "O",
+    "E"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "T",
+        ""
+      ],
+      [
+        "",
+        "",
+        "P",
+        "E",
+        "P",
+        "O",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "R",
+        "",
+        ""
+      ],
+      [
+        "U",
+        "H",
+        "",
+        "T",
+        "O",
+        "N",
+        "Y"
+      ],
+      [
+        "",
+        "A",
+        "",
+        "",
+        "B",
+        "",
+        ""
+      ],
+      [
+        "C",
+        "A",
+        "S",
+        "H",
+        "E",
+        "W",
+        ""
+      ],
+      [
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,2",
+      "1,3",
+      "1,4",
+      "1,5",
+      "3,0",
+      "0,5"
+    ],
+    "score": 76,
+    "completionBonus": 50,
+    "words": [
+      "PEPO",
+      "UH",
+      "PROBE",
+      "TO"
+    ],
+    "scoringWords": [
+      {
+        "word": "PEPO",
+        "row": 1,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 8
+      },
+      {
+        "word": "UH",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "PROBE",
+        "row": 1,
+        "col": 4,
+        "direction": "vertical",
+        "score": 9
+      },
+      {
+        "word": "TO",
+        "row": 0,
+        "col": 5,
+        "direction": "vertical",
+        "score": 4
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "PEPO",
+        "row": 1,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 17,
+        "usedTiles": 4,
+        "newKeys": [
+          "1,2",
+          "1,3",
+          "1,4",
+          "1,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "PEPO",
+            "row": 1,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 8
+          },
+          {
+            "word": "PROBE",
+            "row": 1,
+            "col": 4,
+            "direction": "vertical",
+            "score": 9
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "UH",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 5,
+        "usedTiles": 1,
+        "newKeys": [
+          "3,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "UH",
+            "row": 3,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 5
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "TO",
+        "row": 0,
+        "col": 5,
+        "direction": "vertical",
+        "score": 4,
+        "usedTiles": 1,
+        "newKeys": [
+          "0,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "TO",
+            "row": 0,
+            "col": 5,
+            "direction": "vertical",
+            "score": 4
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 736
+  }
+}
