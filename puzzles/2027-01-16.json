@@ -1,0 +1,356 @@
+{
+  "date": "2027-01-16",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Y",
+      "",
+      "T",
+      "",
+      "",
+      ""
+    ],
+    [
+      "M",
+      "O",
+      "T",
+      "H",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "G",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "D",
+      "E",
+      "F",
+      "L",
+      "E",
+      "A",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "O",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "Y",
+      "",
+      "T",
+      "",
+      "",
+      ""
+    ],
+    [
+      "M",
+      "O",
+      "T",
+      "H",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "G",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "D",
+      "E",
+      "F",
+      "L",
+      "E",
+      "A",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "3,6": "triple-word",
+    "1,6": "double-word",
+    "0,0": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "0,0": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "DEFLEA",
+      "row": 6,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "YOGEE",
+      "row": 2,
+      "col": 1,
+      "direction": "vertical"
+    },
+    {
+      "word": "MOTH",
+      "row": 3,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "DOTH",
+      "row": 0,
+      "col": 3,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "T",
+    "C",
+    "U",
+    "O",
+    "A",
+    "L"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "D",
+        "",
+        "",
+        ""
+      ],
+      [
+        "C",
+        "",
+        "L",
+        "O",
+        "U",
+        "T",
+        ""
+      ],
+      [
+        "O",
+        "Y",
+        "",
+        "T",
+        "",
+        "",
+        ""
+      ],
+      [
+        "M",
+        "O",
+        "T",
+        "H",
+        "",
+        "",
+        ""
+      ],
+      [
+        "A",
+        "G",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "E",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "D",
+        "E",
+        "F",
+        "L",
+        "E",
+        "A",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,0",
+      "2,0",
+      "4,0",
+      "1,2",
+      "1,4",
+      "1,5"
+    ],
+    "score": 70,
+    "completionBonus": 50,
+    "words": [
+      "LOUT",
+      "OY",
+      "AG",
+      "COMA"
+    ],
+    "scoringWords": [
+      {
+        "word": "LOUT",
+        "row": 1,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "OY",
+        "row": 2,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "AG",
+        "row": 4,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "COMA",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 8
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "COMA",
+        "row": 1,
+        "col": 0,
+        "direction": "vertical",
+        "score": 16,
+        "usedTiles": 3,
+        "newKeys": [
+          "1,0",
+          "2,0",
+          "4,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "OY",
+            "row": 2,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "AG",
+            "row": 4,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "COMA",
+            "row": 1,
+            "col": 0,
+            "direction": "vertical",
+            "score": 8
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "LOUT",
+        "row": 1,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 4,
+        "usedTiles": 3,
+        "newKeys": [
+          "1,2",
+          "1,4",
+          "1,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "LOUT",
+            "row": 1,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 4
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1002
+  }
+}
