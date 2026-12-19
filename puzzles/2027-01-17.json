@@ -1,0 +1,375 @@
+{
+  "date": "2027-01-17",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "N",
+      "",
+      "",
+      "V",
+      "",
+      ""
+    ],
+    [
+      "T",
+      "I",
+      "N",
+      "E",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "",
+      "X",
+      "",
+      "",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "P",
+      "E",
+      "C",
+      "T",
+      "I",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "",
+      "",
+      "C",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "N",
+      "",
+      "",
+      "V",
+      "",
+      ""
+    ],
+    [
+      "T",
+      "I",
+      "N",
+      "E",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "",
+      "X",
+      "",
+      "",
+      "T",
+      "",
+      ""
+    ],
+    [
+      "P",
+      "E",
+      "C",
+      "T",
+      "I",
+      "N",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "",
+      "",
+      "C",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "1,6": "double-word",
+    "6,6": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "6,6": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "PECTIN",
+      "row": 4,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "VATIC",
+      "row": 1,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "NIXED",
+      "row": 1,
+      "col": 1,
+      "direction": "vertical"
+    },
+    {
+      "word": "TINEA",
+      "row": 2,
+      "col": 0,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "U",
+    "L",
+    "A",
+    "D",
+    "I",
+    "H"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "U",
+        "H",
+        "",
+        "L",
+        ""
+      ],
+      [
+        "",
+        "N",
+        "",
+        "A",
+        "V",
+        "I",
+        "D"
+      ],
+      [
+        "T",
+        "I",
+        "N",
+        "E",
+        "A",
+        "",
+        ""
+      ],
+      [
+        "",
+        "X",
+        "",
+        "",
+        "T",
+        "",
+        ""
+      ],
+      [
+        "P",
+        "E",
+        "C",
+        "T",
+        "I",
+        "N",
+        ""
+      ],
+      [
+        "",
+        "D",
+        "",
+        "",
+        "C",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,3",
+      "1,5",
+      "1,6",
+      "0,2",
+      "0,3",
+      "0,5"
+    ],
+    "score": 79,
+    "completionBonus": 50,
+    "words": [
+      "UH",
+      "AVID",
+      "HAE",
+      "LI"
+    ],
+    "scoringWords": [
+      {
+        "word": "UH",
+        "row": 0,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "AVID",
+        "row": 1,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 16
+      },
+      {
+        "word": "HAE",
+        "row": 0,
+        "col": 3,
+        "direction": "vertical",
+        "score": 6
+      },
+      {
+        "word": "LI",
+        "row": 0,
+        "col": 5,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "AVID",
+        "row": 1,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 18,
+        "usedTiles": 3,
+        "newKeys": [
+          "1,3",
+          "1,5",
+          "1,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "AVID",
+            "row": 1,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 16
+          },
+          {
+            "word": "AE",
+            "row": 1,
+            "col": 3,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "UH",
+        "row": 0,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 11,
+        "usedTiles": 2,
+        "newKeys": [
+          "0,2",
+          "0,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "UH",
+            "row": 0,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "HAE",
+            "row": 0,
+            "col": 3,
+            "direction": "vertical",
+            "score": 6
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "LI",
+        "row": 0,
+        "col": 5,
+        "direction": "vertical",
+        "score": 2,
+        "usedTiles": 1,
+        "newKeys": [
+          "0,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "LI",
+            "row": 0,
+            "col": 5,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 835
+  }
+}
