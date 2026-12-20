@@ -1,0 +1,372 @@
+{
+  "date": "2027-01-18",
+  "boardSize": 7,
+  "board": [
+    [
+      "C",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "N",
+      "",
+      "",
+      "T",
+      "I",
+      "D",
+      "E"
+    ],
+    [
+      "I",
+      "",
+      "",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "C",
+      "I",
+      "T",
+      "R",
+      "A",
+      "L",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "C",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "O",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "N",
+      "",
+      "",
+      "T",
+      "I",
+      "D",
+      "E"
+    ],
+    [
+      "I",
+      "",
+      "",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "C",
+      "I",
+      "T",
+      "R",
+      "A",
+      "L",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "0,4": "double-word",
+    "0,2": "flat-bonus",
+    "0,6": "double-letter",
+    "6,1": "triple-letter",
+    "6,3": "triple-letter",
+    "6,6": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,2": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "CITRAL",
+      "row": 4,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "DAL",
+      "row": 2,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "CONIC",
+      "row": 0,
+      "col": 0,
+      "direction": "vertical"
+    },
+    {
+      "word": "TIDE",
+      "row": 2,
+      "col": 3,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "I",
+    "O",
+    "X",
+    "A",
+    "S",
+    "Y"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "C",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "O",
+        "",
+        "",
+        "S",
+        "",
+        "",
+        ""
+      ],
+      [
+        "N",
+        "",
+        "",
+        "T",
+        "I",
+        "D",
+        "E"
+      ],
+      [
+        "I",
+        "",
+        "",
+        "Y",
+        "",
+        "A",
+        ""
+      ],
+      [
+        "C",
+        "I",
+        "T",
+        "R",
+        "A",
+        "L",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "A",
+        "I",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "O",
+        "X",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "1,3",
+      "3,3",
+      "5,3",
+      "6,3",
+      "6,2",
+      "5,4"
+    ],
+    "score": 111,
+    "completionBonus": 50,
+    "words": [
+      "AI",
+      "OX",
+      "STYRAX",
+      "AI"
+    ],
+    "scoringWords": [
+      {
+        "word": "AI",
+        "row": 5,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "OX",
+        "row": 6,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 25
+      },
+      {
+        "word": "STYRAX",
+        "row": 1,
+        "col": 3,
+        "direction": "vertical",
+        "score": 32
+      },
+      {
+        "word": "AI",
+        "row": 4,
+        "col": 4,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "STYRAX",
+        "row": 1,
+        "col": 3,
+        "direction": "vertical",
+        "score": 32,
+        "usedTiles": 4,
+        "newKeys": [
+          "1,3",
+          "3,3",
+          "5,3",
+          "6,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "STYRAX",
+            "row": 1,
+            "col": 3,
+            "direction": "vertical",
+            "score": 32
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "OX",
+        "row": 6,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 25,
+        "usedTiles": 1,
+        "newKeys": [
+          "6,2"
+        ],
+        "scoringWords": [
+          {
+            "word": "OX",
+            "row": 6,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 25
+          }
+        ]
+      },
+      {
+        "turn": 3,
+        "word": "AI",
+        "row": 5,
+        "col": 3,
+        "direction": "horizontal",
+        "score": 4,
+        "usedTiles": 1,
+        "newKeys": [
+          "5,4"
+        ],
+        "scoringWords": [
+          {
+            "word": "AI",
+            "row": 5,
+            "col": 3,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "AI",
+            "row": 4,
+            "col": 4,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 869
+  }
+}
