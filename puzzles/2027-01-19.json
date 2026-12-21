@@ -1,0 +1,402 @@
+{
+  "date": "2027-01-19",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "D",
+      ""
+    ],
+    [
+      "",
+      "",
+      "U",
+      "",
+      "",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "O",
+      "B",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "E",
+      "I",
+      "L",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "P",
+      "",
+      "",
+      "D",
+      ""
+    ],
+    [
+      "",
+      "",
+      "U",
+      "",
+      "",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "O",
+      "B",
+      "E",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "E",
+      "I",
+      "L",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "T",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,0": "double-word",
+    "1,0": "flat-bonus",
+    "6,4": "double-letter",
+    "6,6": "triple-letter"
+  },
+  "flatBonusValues": {
+    "1,0": 4
+  },
+  "puzzleWords": [
+    {
+      "word": "PULLET",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "LOBE",
+      "row": 2,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "HEIL",
+      "row": 4,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "DIET",
+      "row": 0,
+      "col": 5,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "O",
+    "E",
+    "G",
+    "O",
+    "D",
+    "D"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "P",
+        "",
+        "",
+        "D",
+        "E"
+      ],
+      [
+        "",
+        "",
+        "U",
+        "",
+        "",
+        "I",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "L",
+        "O",
+        "B",
+        "E",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "L",
+        "",
+        "",
+        "T",
+        "O"
+      ],
+      [
+        "",
+        "H",
+        "E",
+        "I",
+        "L",
+        "",
+        ""
+      ],
+      [
+        "G",
+        "O",
+        "T",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "0,6",
+      "1,6",
+      "2,6",
+      "3,6",
+      "5,0",
+      "5,1"
+    ],
+    "score": 81,
+    "completionBonus": 50,
+    "words": [
+      "DE",
+      "ID",
+      "LOBED",
+      "TO",
+      "GOT",
+      "HO",
+      "EDDO"
+    ],
+    "scoringWords": [
+      {
+        "word": "DE",
+        "row": 0,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "ID",
+        "row": 1,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 3
+      },
+      {
+        "word": "LOBED",
+        "row": 2,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 8
+      },
+      {
+        "word": "TO",
+        "row": 3,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "GOT",
+        "row": 5,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "HO",
+        "row": 4,
+        "col": 1,
+        "direction": "vertical",
+        "score": 5
+      },
+      {
+        "word": "EDDO",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 6
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "EDDO",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 22,
+        "usedTiles": 4,
+        "newKeys": [
+          "0,6",
+          "1,6",
+          "2,6",
+          "3,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "DE",
+            "row": 0,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "ID",
+            "row": 1,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 3
+          },
+          {
+            "word": "LOBED",
+            "row": 2,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 8
+          },
+          {
+            "word": "TO",
+            "row": 3,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "EDDO",
+            "row": 0,
+            "col": 6,
+            "direction": "vertical",
+            "score": 6
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "GOT",
+        "row": 5,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 9,
+        "usedTiles": 2,
+        "newKeys": [
+          "5,0",
+          "5,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "GOT",
+            "row": 5,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "HO",
+            "row": 4,
+            "col": 1,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 566
+  }
+}
