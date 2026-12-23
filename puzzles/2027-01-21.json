@@ -1,0 +1,355 @@
+{
+  "date": "2027-01-21",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "M",
+      "",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "N",
+      "E",
+      "A",
+      "P",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "",
+      "Z",
+      "",
+      ""
+    ],
+    [
+      "",
+      "A",
+      "",
+      "",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "",
+      "I",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "O",
+      "W",
+      "N",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "M",
+      "",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "N",
+      "E",
+      "A",
+      "P",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "",
+      "Z",
+      "",
+      ""
+    ],
+    [
+      "",
+      "A",
+      "",
+      "",
+      "E",
+      "",
+      ""
+    ],
+    [
+      "",
+      "I",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "D",
+      "O",
+      "W",
+      "N",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "3,6": "double-word",
+    "6,6": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "6,6": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "SHAIRD",
+      "row": 1,
+      "col": 1,
+      "direction": "vertical"
+    },
+    {
+      "word": "SNEAP",
+      "row": 1,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "DOWN",
+      "row": 6,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "MAZE",
+      "row": 0,
+      "col": 4,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "R",
+    "E",
+    "U",
+    "I",
+    "N",
+    "S"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "M",
+        "",
+        ""
+      ],
+      [
+        "",
+        "S",
+        "N",
+        "E",
+        "A",
+        "P",
+        ""
+      ],
+      [
+        "",
+        "H",
+        "",
+        "",
+        "Z",
+        "",
+        ""
+      ],
+      [
+        "",
+        "A",
+        "I",
+        "",
+        "E",
+        "",
+        ""
+      ],
+      [
+        "",
+        "I",
+        "N",
+        "U",
+        "R",
+        "E",
+        "S"
+      ],
+      [
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "D",
+        "O",
+        "W",
+        "N",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "4,2",
+      "4,3",
+      "4,4",
+      "4,5",
+      "4,6",
+      "3,2"
+    ],
+    "score": 76,
+    "completionBonus": 50,
+    "words": [
+      "AI",
+      "INURES",
+      "IN",
+      "MAZER"
+    ],
+    "scoringWords": [
+      {
+        "word": "AI",
+        "row": 3,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "INURES",
+        "row": 4,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 6
+      },
+      {
+        "word": "IN",
+        "row": 3,
+        "col": 2,
+        "direction": "vertical",
+        "score": 2
+      },
+      {
+        "word": "MAZER",
+        "row": 0,
+        "col": 4,
+        "direction": "vertical",
+        "score": 16
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "INURES",
+        "row": 4,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 22,
+        "usedTiles": 5,
+        "newKeys": [
+          "4,2",
+          "4,3",
+          "4,4",
+          "4,5",
+          "4,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "INURES",
+            "row": 4,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 6
+          },
+          {
+            "word": "MAZER",
+            "row": 0,
+            "col": 4,
+            "direction": "vertical",
+            "score": 16
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "AI",
+        "row": 3,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 4,
+        "usedTiles": 1,
+        "newKeys": [
+          "3,2"
+        ],
+        "scoringWords": [
+          {
+            "word": "AI",
+            "row": 3,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "IN",
+            "row": 3,
+            "col": 2,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1604
+  }
+}
