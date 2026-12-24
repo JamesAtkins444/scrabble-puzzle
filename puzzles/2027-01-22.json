@@ -1,0 +1,358 @@
+{
+  "date": "2027-01-22",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "T",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "",
+      "",
+      "C",
+      "",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "",
+      "H",
+      "E",
+      "F",
+      "T"
+    ],
+    [
+      "B",
+      "",
+      "",
+      "",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "E",
+      "L",
+      "O",
+      "D",
+      "E",
+      "A",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "T",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "R",
+      "",
+      "",
+      "",
+      "C",
+      "",
+      ""
+    ],
+    [
+      "I",
+      "",
+      "",
+      "H",
+      "E",
+      "F",
+      "T"
+    ],
+    [
+      "B",
+      "",
+      "",
+      "",
+      "D",
+      "",
+      ""
+    ],
+    [
+      "E",
+      "L",
+      "O",
+      "D",
+      "E",
+      "A",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "0,4": "triple-word",
+    "1,2": "double-word",
+    "0,6": "flat-bonus",
+    "0,0": "triple-letter",
+    "2,6": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,6": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "ELODEA",
+      "row": 6,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "CEDE",
+      "row": 3,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "TRIBE",
+      "row": 2,
+      "col": 0,
+      "direction": "vertical"
+    },
+    {
+      "word": "HEFT",
+      "row": 4,
+      "col": 3,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "G",
+    "O",
+    "A",
+    "B",
+    "E",
+    "Y"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "B"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "E"
+      ],
+      [
+        "T",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "G"
+      ],
+      [
+        "R",
+        "",
+        "",
+        "",
+        "C",
+        "",
+        "A"
+      ],
+      [
+        "I",
+        "",
+        "",
+        "H",
+        "E",
+        "F",
+        "T"
+      ],
+      [
+        "B",
+        "",
+        "Y",
+        "O",
+        "D",
+        "",
+        ""
+      ],
+      [
+        "E",
+        "L",
+        "O",
+        "D",
+        "E",
+        "A",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "5,2",
+      "5,3",
+      "0,6",
+      "1,6",
+      "2,6",
+      "3,6"
+    ],
+    "score": 82,
+    "completionBonus": 50,
+    "words": [
+      "YOD",
+      "YO",
+      "HOD",
+      "BEGAT"
+    ],
+    "scoringWords": [
+      {
+        "word": "YOD",
+        "row": 5,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 7
+      },
+      {
+        "word": "YO",
+        "row": 5,
+        "col": 2,
+        "direction": "vertical",
+        "score": 5
+      },
+      {
+        "word": "HOD",
+        "row": 4,
+        "col": 3,
+        "direction": "vertical",
+        "score": 7
+      },
+      {
+        "word": "BEGAT",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 13
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "YOD",
+        "row": 5,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 19,
+        "usedTiles": 2,
+        "newKeys": [
+          "5,2",
+          "5,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "YOD",
+            "row": 5,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 7
+          },
+          {
+            "word": "YO",
+            "row": 5,
+            "col": 2,
+            "direction": "vertical",
+            "score": 5
+          },
+          {
+            "word": "HOD",
+            "row": 4,
+            "col": 3,
+            "direction": "vertical",
+            "score": 7
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "BEGAT",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 13,
+        "usedTiles": 4,
+        "newKeys": [
+          "0,6",
+          "1,6",
+          "2,6",
+          "3,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "BEGAT",
+            "row": 0,
+            "col": 6,
+            "direction": "vertical",
+            "score": 13
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1275
+  }
+}
