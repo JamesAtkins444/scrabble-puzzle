@@ -1,0 +1,357 @@
+{
+  "date": "2027-01-23",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "P",
+      "E",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "A",
+      "R",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "G",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "O",
+      "O",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "P",
+      "E",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "A",
+      "R",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "G",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "C",
+      "O",
+      "O",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "D",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "A",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "6,6": "triple-word",
+    "4,0": "double-word",
+    "1,0": "flat-bonus",
+    "6,0": "double-letter"
+  },
+  "flatBonusValues": {
+    "1,0": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "PAGODA",
+      "row": 0,
+      "col": 3,
+      "direction": "vertical"
+    },
+    {
+      "word": "PET",
+      "row": 0,
+      "col": 3,
+      "direction": "horizontal"
+    },
+    {
+      "word": "LARI",
+      "row": 1,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "COOED",
+      "row": 3,
+      "col": 2,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "I",
+    "E",
+    "N",
+    "Z",
+    "E",
+    "B"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "P",
+        "E",
+        "T",
+        ""
+      ],
+      [
+        "",
+        "",
+        "L",
+        "A",
+        "R",
+        "I",
+        ""
+      ],
+      [
+        "",
+        "",
+        "",
+        "G",
+        "",
+        "N",
+        "E"
+      ],
+      [
+        "",
+        "",
+        "C",
+        "O",
+        "O",
+        "E",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "",
+        "D",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "B",
+        "A",
+        "I",
+        "Z",
+        "E"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "5,2",
+      "5,4",
+      "5,5",
+      "5,6",
+      "2,5",
+      "2,6"
+    ],
+    "score": 75,
+    "completionBonus": 50,
+    "words": [
+      "NE",
+      "BAIZE",
+      "TINE",
+      "ED"
+    ],
+    "scoringWords": [
+      {
+        "word": "NE",
+        "row": 2,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 2
+      },
+      {
+        "word": "BAIZE",
+        "row": 5,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 16
+      },
+      {
+        "word": "TINE",
+        "row": 0,
+        "col": 5,
+        "direction": "vertical",
+        "score": 4
+      },
+      {
+        "word": "ED",
+        "row": 2,
+        "col": 6,
+        "direction": "vertical",
+        "score": 3
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "BAIZE",
+        "row": 5,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 16,
+        "usedTiles": 4,
+        "newKeys": [
+          "5,2",
+          "5,4",
+          "5,5",
+          "5,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "BAIZE",
+            "row": 5,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 16
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "NE",
+        "row": 2,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 9,
+        "usedTiles": 2,
+        "newKeys": [
+          "2,5",
+          "2,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "NE",
+            "row": 2,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 2
+          },
+          {
+            "word": "TINE",
+            "row": 0,
+            "col": 5,
+            "direction": "vertical",
+            "score": 4
+          },
+          {
+            "word": "ED",
+            "row": 2,
+            "col": 6,
+            "direction": "vertical",
+            "score": 3
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 556
+  }
+}
