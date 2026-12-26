@@ -1,0 +1,327 @@
+{
+  "date": "2027-01-24",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "G",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "A",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "O",
+      "",
+      "",
+      "K",
+      ""
+    ],
+    [
+      "S",
+      "O",
+      "L",
+      "I",
+      "D",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "P",
+      "",
+      "",
+      "",
+      "L",
+      ""
+    ],
+    [
+      "",
+      "P",
+      "",
+      "",
+      "",
+      "O",
+      ""
+    ],
+    [
+      "",
+      "Y",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "G",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "A",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "O",
+      "",
+      "",
+      "K",
+      ""
+    ],
+    [
+      "S",
+      "O",
+      "L",
+      "I",
+      "D",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "P",
+      "",
+      "",
+      "",
+      "L",
+      ""
+    ],
+    [
+      "",
+      "P",
+      "",
+      "",
+      "",
+      "O",
+      ""
+    ],
+    [
+      "",
+      "Y",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "0,4": "double-word",
+    "5,3": "flat-bonus",
+    "0,6": "triple-letter",
+    "0,0": "double-letter"
+  },
+  "flatBonusValues": {
+    "5,3": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "SOLIDI",
+      "row": 3,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "KILO",
+      "row": 2,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "GAOL",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "SOPPY",
+      "row": 2,
+      "col": 1,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "A",
+    "S",
+    "D",
+    "A",
+    "T",
+    "I"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "G",
+        "A",
+        "D",
+        "I",
+        "S"
+      ],
+      [
+        "",
+        "",
+        "A",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "S",
+        "O",
+        "",
+        "",
+        "K",
+        ""
+      ],
+      [
+        "S",
+        "O",
+        "L",
+        "I",
+        "D",
+        "I",
+        ""
+      ],
+      [
+        "",
+        "P",
+        "",
+        "",
+        "",
+        "L",
+        ""
+      ],
+      [
+        "",
+        "P",
+        "A",
+        "T",
+        "",
+        "O",
+        ""
+      ],
+      [
+        "",
+        "Y",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "0,3",
+      "0,4",
+      "0,5",
+      "0,6",
+      "5,2",
+      "5,3"
+    ],
+    "score": 75,
+    "completionBonus": 50,
+    "words": [
+      "GADIS",
+      "PAT"
+    ],
+    "scoringWords": [
+      {
+        "word": "GADIS",
+        "row": 0,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 18
+      },
+      {
+        "word": "PAT",
+        "row": 5,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 7
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "GADIS",
+        "row": 0,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 18,
+        "usedTiles": 4,
+        "newKeys": [
+          "0,3",
+          "0,4",
+          "0,5",
+          "0,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "GADIS",
+            "row": 0,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 18
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "PAT",
+        "row": 5,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 7,
+        "usedTiles": 2,
+        "newKeys": [
+          "5,2",
+          "5,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "PAT",
+            "row": 5,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 7
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1178
+  }
+}
