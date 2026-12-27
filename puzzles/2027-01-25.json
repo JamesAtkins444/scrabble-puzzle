@@ -1,0 +1,358 @@
+{
+  "date": "2027-01-25",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "L",
+      "E",
+      "M",
+      "M",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "G",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "L",
+      "A",
+      "P",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "T",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "L",
+      "E",
+      "M",
+      "M",
+      "A",
+      "",
+      ""
+    ],
+    [
+      "",
+      "R",
+      "",
+      "",
+      "G",
+      "",
+      ""
+    ],
+    [
+      "",
+      "E",
+      "",
+      "",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "L",
+      "A",
+      "P",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "T",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "1,6": "double-word",
+    "6,4": "flat-bonus",
+    "5,6": "double-letter",
+    "0,3": "triple-letter",
+    "3,6": "double-letter"
+  },
+  "flatBonusValues": {
+    "6,4": 4
+  },
+  "puzzleWords": [
+    {
+      "word": "HEREAT",
+      "row": 1,
+      "col": 1,
+      "direction": "vertical"
+    },
+    {
+      "word": "LAP",
+      "row": 5,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "LEMMA",
+      "row": 2,
+      "col": 0,
+      "direction": "horizontal"
+    },
+    {
+      "word": "AGO",
+      "row": 2,
+      "col": 4,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "E",
+    "O",
+    "N",
+    "R",
+    "Y",
+    "E"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "R",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "H",
+        "O",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "L",
+        "E",
+        "M",
+        "M",
+        "A",
+        "",
+        ""
+      ],
+      [
+        "",
+        "R",
+        "",
+        "",
+        "G",
+        "",
+        ""
+      ],
+      [
+        "",
+        "E",
+        "",
+        "",
+        "O",
+        "",
+        ""
+      ],
+      [
+        "L",
+        "A",
+        "P",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "T",
+        "E",
+        "E",
+        "N",
+        "Y",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "6,2",
+      "6,3",
+      "6,4",
+      "6,5",
+      "0,2",
+      "1,2"
+    ],
+    "score": 76,
+    "completionBonus": 50,
+    "words": [
+      "HO",
+      "TEENY",
+      "ROM",
+      "PE"
+    ],
+    "scoringWords": [
+      {
+        "word": "HO",
+        "row": 1,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "TEENY",
+        "row": 6,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 12
+      },
+      {
+        "word": "ROM",
+        "row": 0,
+        "col": 2,
+        "direction": "vertical",
+        "score": 5
+      },
+      {
+        "word": "PE",
+        "row": 5,
+        "col": 2,
+        "direction": "vertical",
+        "score": 4
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "TEENY",
+        "row": 6,
+        "col": 1,
+        "direction": "horizontal",
+        "score": 16,
+        "usedTiles": 4,
+        "newKeys": [
+          "6,2",
+          "6,3",
+          "6,4",
+          "6,5"
+        ],
+        "scoringWords": [
+          {
+            "word": "TEENY",
+            "row": 6,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 12
+          },
+          {
+            "word": "PE",
+            "row": 5,
+            "col": 2,
+            "direction": "vertical",
+            "score": 4
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "ROM",
+        "row": 0,
+        "col": 2,
+        "direction": "vertical",
+        "score": 10,
+        "usedTiles": 2,
+        "newKeys": [
+          "0,2",
+          "1,2"
+        ],
+        "scoringWords": [
+          {
+            "word": "HO",
+            "row": 1,
+            "col": 1,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "ROM",
+            "row": 0,
+            "col": 2,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 907
+  }
+}
