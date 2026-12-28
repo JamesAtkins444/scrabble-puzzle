@@ -1,0 +1,372 @@
+{
+  "date": "2027-01-26",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "I",
+      "L",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "",
+      "",
+      "B",
+      ""
+    ],
+    [
+      "",
+      "",
+      "I",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "I",
+      "N",
+      "F",
+      "I",
+      "R",
+      "M"
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "K",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "S",
+      "I",
+      "L",
+      "O",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "M",
+      "",
+      "",
+      "B",
+      ""
+    ],
+    [
+      "",
+      "",
+      "I",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "I",
+      "N",
+      "F",
+      "I",
+      "R",
+      "M"
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "K",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "0,4": "double-word",
+    "0,6": "flat-bonus",
+    "0,0": "triple-letter",
+    "0,2": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,6": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "INFIRM",
+      "row": 5,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "BARK",
+      "row": 3,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "IMINO",
+      "row": 2,
+      "col": 2,
+      "direction": "vertical"
+    },
+    {
+      "word": "SILO",
+      "row": 2,
+      "col": 1,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "V",
+    "A",
+    "F",
+    "O",
+    "N",
+    "U"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "N"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "O"
+      ],
+      [
+        "",
+        "S",
+        "I",
+        "L",
+        "O",
+        "",
+        "V"
+      ],
+      [
+        "",
+        "",
+        "M",
+        "U",
+        "",
+        "B",
+        "A"
+      ],
+      [
+        "",
+        "",
+        "I",
+        "F",
+        "",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "I",
+        "N",
+        "F",
+        "I",
+        "R",
+        "M"
+      ],
+      [
+        "",
+        "",
+        "O",
+        "",
+        "",
+        "K",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "3,3",
+      "4,3",
+      "0,6",
+      "1,6",
+      "2,6",
+      "3,6"
+    ],
+    "score": 83,
+    "completionBonus": 50,
+    "words": [
+      "MU",
+      "BA",
+      "IF",
+      "LUFF",
+      "NOVA"
+    ],
+    "scoringWords": [
+      {
+        "word": "MU",
+        "row": 3,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "BA",
+        "row": 3,
+        "col": 5,
+        "direction": "horizontal",
+        "score": 4
+      },
+      {
+        "word": "IF",
+        "row": 4,
+        "col": 2,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "LUFF",
+        "row": 2,
+        "col": 3,
+        "direction": "vertical",
+        "score": 10
+      },
+      {
+        "word": "NOVA",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 10
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "LUFF",
+        "row": 2,
+        "col": 3,
+        "direction": "vertical",
+        "score": 19,
+        "usedTiles": 2,
+        "newKeys": [
+          "3,3",
+          "4,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "MU",
+            "row": 3,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "IF",
+            "row": 4,
+            "col": 2,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "LUFF",
+            "row": 2,
+            "col": 3,
+            "direction": "vertical",
+            "score": 10
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "NOVA",
+        "row": 0,
+        "col": 6,
+        "direction": "vertical",
+        "score": 14,
+        "usedTiles": 4,
+        "newKeys": [
+          "0,6",
+          "1,6",
+          "2,6",
+          "3,6"
+        ],
+        "scoringWords": [
+          {
+            "word": "BA",
+            "row": 3,
+            "col": 5,
+            "direction": "horizontal",
+            "score": 4
+          },
+          {
+            "word": "NOVA",
+            "row": 0,
+            "col": 6,
+            "direction": "vertical",
+            "score": 10
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 758
+  }
+}
