@@ -1,0 +1,377 @@
+{
+  "date": "2027-01-27",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "S",
+      ""
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "",
+      "P",
+      "O",
+      "I",
+      "N",
+      "T"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "O",
+      "R",
+      "R",
+      "O",
+      "R"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "S",
+      ""
+    ],
+    [
+      "",
+      "",
+      "O",
+      "",
+      "",
+      "A",
+      ""
+    ],
+    [
+      "",
+      "",
+      "P",
+      "O",
+      "I",
+      "N",
+      "T"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "T",
+      ""
+    ],
+    [
+      "",
+      "H",
+      "O",
+      "R",
+      "R",
+      "O",
+      "R"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "2,0": "double-word",
+    "0,0": "flat-bonus"
+  },
+  "flatBonusValues": {
+    "0,0": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "HORROR",
+      "row": 5,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "SANTO",
+      "row": 1,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "POINT",
+      "row": 3,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "LOOP",
+      "row": 0,
+      "col": 2,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "O",
+    "E",
+    "R",
+    "P",
+    "T",
+    "E"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "L",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "",
+        "",
+        "O",
+        "",
+        "",
+        "S",
+        ""
+      ],
+      [
+        "",
+        "",
+        "O",
+        "",
+        "",
+        "A",
+        ""
+      ],
+      [
+        "",
+        "",
+        "P",
+        "O",
+        "I",
+        "N",
+        "T"
+      ],
+      [
+        "",
+        "R",
+        "",
+        "",
+        "",
+        "T",
+        ""
+      ],
+      [
+        "",
+        "H",
+        "O",
+        "R",
+        "R",
+        "O",
+        "R"
+      ],
+      [
+        "T",
+        "O",
+        "P",
+        "E",
+        "E",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "6,0",
+      "6,1",
+      "6,2",
+      "6,3",
+      "6,4",
+      "4,1"
+    ],
+    "score": 71,
+    "completionBonus": 50,
+    "words": [
+      "TOPEE",
+      "RHO",
+      "OP",
+      "RE",
+      "RE"
+    ],
+    "scoringWords": [
+      {
+        "word": "TOPEE",
+        "row": 6,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 7
+      },
+      {
+        "word": "RHO",
+        "row": 4,
+        "col": 1,
+        "direction": "vertical",
+        "score": 6
+      },
+      {
+        "word": "OP",
+        "row": 5,
+        "col": 2,
+        "direction": "vertical",
+        "score": 4
+      },
+      {
+        "word": "RE",
+        "row": 5,
+        "col": 3,
+        "direction": "vertical",
+        "score": 2
+      },
+      {
+        "word": "RE",
+        "row": 5,
+        "col": 4,
+        "direction": "vertical",
+        "score": 2
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "TOPEE",
+        "row": 6,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 20,
+        "usedTiles": 5,
+        "newKeys": [
+          "6,0",
+          "6,1",
+          "6,2",
+          "6,3",
+          "6,4"
+        ],
+        "scoringWords": [
+          {
+            "word": "TOPEE",
+            "row": 6,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 7
+          },
+          {
+            "word": "HO",
+            "row": 5,
+            "col": 1,
+            "direction": "vertical",
+            "score": 5
+          },
+          {
+            "word": "OP",
+            "row": 5,
+            "col": 2,
+            "direction": "vertical",
+            "score": 4
+          },
+          {
+            "word": "RE",
+            "row": 5,
+            "col": 3,
+            "direction": "vertical",
+            "score": 2
+          },
+          {
+            "word": "RE",
+            "row": 5,
+            "col": 4,
+            "direction": "vertical",
+            "score": 2
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "RHO",
+        "row": 4,
+        "col": 1,
+        "direction": "vertical",
+        "score": 6,
+        "usedTiles": 1,
+        "newKeys": [
+          "4,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "RHO",
+            "row": 4,
+            "col": 1,
+            "direction": "vertical",
+            "score": 6
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 1147
+  }
+}
