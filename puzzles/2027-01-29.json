@@ -1,0 +1,343 @@
+{
+  "date": "2027-01-29",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "T",
+      "A",
+      "H",
+      "R"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "H",
+      "",
+      "L"
+    ],
+    [
+      "",
+      "",
+      "",
+      "F",
+      "I",
+      "C",
+      "E"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "S",
+      "",
+      "Y"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "T",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "T",
+      "A",
+      "H",
+      "R"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "I"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "H",
+      "",
+      "L"
+    ],
+    [
+      "",
+      "",
+      "",
+      "F",
+      "I",
+      "C",
+      "E"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "S",
+      "",
+      "Y"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "T",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "2,0": "triple-word",
+    "4,1": "double-word",
+    "0,1": "flat-bonus",
+    "2,2": "triple-letter",
+    "6,1": "double-letter"
+  },
+  "flatBonusValues": {
+    "0,1": 2
+  },
+  "puzzleWords": [
+    {
+      "word": "RIDLEY",
+      "row": 0,
+      "col": 6,
+      "direction": "vertical"
+    },
+    {
+      "word": "FICE",
+      "row": 4,
+      "col": 3,
+      "direction": "horizontal"
+    },
+    {
+      "word": "HIST",
+      "row": 3,
+      "col": 4,
+      "direction": "vertical"
+    },
+    {
+      "word": "TAHR",
+      "row": 0,
+      "col": 3,
+      "direction": "horizontal"
+    }
+  ],
+  "initialRackTiles": [
+    "P",
+    "H",
+    "D",
+    "E",
+    "A",
+    "A"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "T",
+        "A",
+        "H",
+        "R"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "I"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "D"
+      ],
+      [
+        "",
+        "D",
+        "",
+        "",
+        "H",
+        "",
+        "L"
+      ],
+      [
+        "",
+        "A",
+        "",
+        "F",
+        "I",
+        "C",
+        "E"
+      ],
+      [
+        "E",
+        "P",
+        "H",
+        "A",
+        "S",
+        "",
+        "Y"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "T",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "5,0",
+      "5,1",
+      "5,2",
+      "5,3",
+      "3,1",
+      "4,1"
+    ],
+    "score": 77,
+    "completionBonus": 50,
+    "words": [
+      "EPHAS",
+      "DAP",
+      "FA"
+    ],
+    "scoringWords": [
+      {
+        "word": "EPHAS",
+        "row": 5,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 10
+      },
+      {
+        "word": "DAP",
+        "row": 3,
+        "col": 1,
+        "direction": "vertical",
+        "score": 12
+      },
+      {
+        "word": "FA",
+        "row": 4,
+        "col": 3,
+        "direction": "vertical",
+        "score": 5
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "EPHAS",
+        "row": 5,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 15,
+        "usedTiles": 4,
+        "newKeys": [
+          "5,0",
+          "5,1",
+          "5,2",
+          "5,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "EPHAS",
+            "row": 5,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 10
+          },
+          {
+            "word": "FA",
+            "row": 4,
+            "col": 3,
+            "direction": "vertical",
+            "score": 5
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "DAP",
+        "row": 3,
+        "col": 1,
+        "direction": "vertical",
+        "score": 12,
+        "usedTiles": 2,
+        "newKeys": [
+          "3,1",
+          "4,1"
+        ],
+        "scoringWords": [
+          {
+            "word": "DAP",
+            "row": 3,
+            "col": 1,
+            "direction": "vertical",
+            "score": 12
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 822
+  }
+}
