@@ -1,0 +1,342 @@
+{
+  "date": "2027-01-31",
+  "boardSize": 7,
+  "board": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "C",
+      ""
+    ],
+    [
+      "",
+      "P",
+      "E",
+      "E",
+      "K",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "X",
+      "P",
+      "A",
+      "T"
+    ],
+    [
+      "",
+      "",
+      "U",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "D",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "originalBoard": [
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "C",
+      ""
+    ],
+    [
+      "",
+      "P",
+      "E",
+      "E",
+      "K",
+      "E",
+      "D"
+    ],
+    [
+      "",
+      "",
+      "",
+      "",
+      "",
+      "R",
+      ""
+    ],
+    [
+      "",
+      "",
+      "L",
+      "",
+      "",
+      "I",
+      ""
+    ],
+    [
+      "",
+      "",
+      "E",
+      "X",
+      "P",
+      "A",
+      "T"
+    ],
+    [
+      "",
+      "",
+      "U",
+      "",
+      "",
+      "",
+      ""
+    ],
+    [
+      "",
+      "",
+      "D",
+      "",
+      "",
+      "",
+      ""
+    ]
+  ],
+  "bonusSquares": {
+    "5,0": "double-word",
+    "6,6": "flat-bonus",
+    "3,0": "double-letter",
+    "6,4": "triple-letter"
+  },
+  "flatBonusValues": {
+    "6,6": 3
+  },
+  "puzzleWords": [
+    {
+      "word": "PEEKED",
+      "row": 1,
+      "col": 1,
+      "direction": "horizontal"
+    },
+    {
+      "word": "CERIA",
+      "row": 0,
+      "col": 5,
+      "direction": "vertical"
+    },
+    {
+      "word": "EXPAT",
+      "row": 4,
+      "col": 2,
+      "direction": "horizontal"
+    },
+    {
+      "word": "LEUD",
+      "row": 3,
+      "col": 2,
+      "direction": "vertical"
+    }
+  ],
+  "initialRackTiles": [
+    "T",
+    "N",
+    "U",
+    "E",
+    "E",
+    "R"
+  ],
+  "bestSolution": {
+    "board": [
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "C",
+        ""
+      ],
+      [
+        "",
+        "P",
+        "E",
+        "E",
+        "K",
+        "E",
+        "D"
+      ],
+      [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "R",
+        ""
+      ],
+      [
+        "R",
+        "U",
+        "L",
+        "E",
+        "",
+        "I",
+        ""
+      ],
+      [
+        "E",
+        "",
+        "E",
+        "X",
+        "P",
+        "A",
+        "T"
+      ],
+      [
+        "N",
+        "",
+        "U",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "T",
+        "",
+        "D",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "newKeys": [
+      "3,0",
+      "3,1",
+      "3,3",
+      "4,0",
+      "5,0",
+      "6,0"
+    ],
+    "score": 74,
+    "completionBonus": 50,
+    "words": [
+      "RULE",
+      "RENT",
+      "EX"
+    ],
+    "scoringWords": [
+      {
+        "word": "RULE",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 5
+      },
+      {
+        "word": "RENT",
+        "row": 3,
+        "col": 0,
+        "direction": "vertical",
+        "score": 10
+      },
+      {
+        "word": "EX",
+        "row": 3,
+        "col": 3,
+        "direction": "vertical",
+        "score": 9
+      }
+    ],
+    "moves": [
+      {
+        "turn": 1,
+        "word": "RULE",
+        "row": 3,
+        "col": 0,
+        "direction": "horizontal",
+        "score": 14,
+        "usedTiles": 3,
+        "newKeys": [
+          "3,0",
+          "3,1",
+          "3,3"
+        ],
+        "scoringWords": [
+          {
+            "word": "RULE",
+            "row": 3,
+            "col": 0,
+            "direction": "horizontal",
+            "score": 5
+          },
+          {
+            "word": "EX",
+            "row": 3,
+            "col": 3,
+            "direction": "vertical",
+            "score": 9
+          }
+        ]
+      },
+      {
+        "turn": 2,
+        "word": "RENT",
+        "row": 3,
+        "col": 0,
+        "direction": "vertical",
+        "score": 10,
+        "usedTiles": 3,
+        "newKeys": [
+          "4,0",
+          "5,0",
+          "6,0"
+        ],
+        "scoringWords": [
+          {
+            "word": "RENT",
+            "row": 3,
+            "col": 0,
+            "direction": "vertical",
+            "score": 10
+          }
+        ]
+      }
+    ],
+    "tilesUsed": 6,
+    "tilesRemaining": 0,
+    "fullSolution": true,
+    "searchLimitReached": false,
+    "visitedCandidates": 992
+  }
+}
